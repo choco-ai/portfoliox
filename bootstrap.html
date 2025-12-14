@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Activities</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            padding: 20px;
+        }
+        .activity-section {
+            margin-bottom: 50px;
+        }
+        .activity-title {
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #0d6efd;
+        }
+    </style>
+</head>
+<body>
+    <!-- Activity 1: Three Column Grid -->
+    <div class="activity-section">
+        <h2 class="activity-title">Activity 1: Three Column Grid</h2>
+        <div class="container-fluid">
+            <div class="row text-center">
+                <div class="col-md-4 bg-primary text-white p-4">
+                    <h3>My Name</h3>
+                    <p class="fs-5">Allexy Teoco</p>
+                </div>
+                <div class="col-md-4 bg-success text-white p-4">
+                    <h3>My Course</h3>
+                    <p class="fs-5">Information Technology</p>
+                </div>
+                <div class="col-md-4 bg-info text-white p-4">
+                    <h3>Favorite Quote</h3>
+                    <p class="fs-5">"Beauty begins the moment you decide to be yourself."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Activity 2: Profile Card -->
+    <div class="activity-section">
+        <h2 class="activity-title">Activity 2: Profile Card</h2>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-lg">
+                        <img src="profile.png" class="card-img-top" alt="Profile Picture">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Allexy Teoco</h5>
+                            <p class="card-text text-muted">
+                                Passionate about exploring the tech world. Eager to know more about the things that might pique my interest.
+                            </p>
+                            <button class="btn btn-primary" onclick="alert('Message feature coming soon!')">Message Me</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
